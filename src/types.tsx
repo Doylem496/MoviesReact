@@ -9,7 +9,7 @@ export interface Movie {
     audienceRatingId: number
     audienceRating: AudienceRating
     criticReviews?: CriticReview[]
-    releaseDate: string // or datetime?
+    releaseDate: string 
     runtimeMinutes: number
     originCountry: string
     language: string
