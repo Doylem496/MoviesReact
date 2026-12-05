@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react"
 import type { Movie, Genre, CriticReview, AudienceRating } from "../types"
-import { Link } from "react-router-dom";
+import { Link } from "react-router";
 
 export default function Home() {
 
