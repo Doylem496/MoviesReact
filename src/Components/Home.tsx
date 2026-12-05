@@ -26,17 +26,19 @@ export default function Home() {
 
     return (
     <>
-    <h1 className="text-2xl font-bold mb-4">Movies</h1>
+    <h1 className="text-2xl font-bold mb-4 bg-red-500 text-white p-2">Ripe Melons</h1>
     {movies.map((movie) => (
-        <div key={movie.id} className = "mb-4">
-        <h2 className="text-xl font-semibold">{movie.title}</h2>
+        <div key={movie.id} className = "mb-4 bg-green-300 p-4">
+        <h2 className="text-xl font-semibold text white">{movie.title}</h2>
     <p>{movie.synopsis}</p>
     <p>Genre: {movie.genre?.title}</p>
     <p><Link to={`/movies/${movie.id}`} className="text-blue-500">View Details</Link></p>
     </div>
     
     ))} 
-  
+          <footer className="bg-gray-800 text-white p-4">
+            Copyright Melon Media Group 2027
+        </footer>
    
    </>
   )
